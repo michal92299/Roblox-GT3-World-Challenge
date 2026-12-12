@@ -1,0 +1,18 @@
+{
+  "title": "Roblox GT3 World Challenge",
+  "tagline": "Wyścigi GT3 w Roblox. Wybierz tor, ustaw się na polach i czekaj, aż zgasną światła.",
+  "robloxUrl": "",
+  "discordUrl": "",
+  "tracks": [
+    { "name": "Spa-Francorchamps", "country": "Belgia", "km": "7,004", "note": "Długie proste, Eau Rouge i kapryśna pogoda." },
+    { "name": "Monza", "country": "Włochy", "km": "5,793", "note": "Najwyższe prędkości i ostre hamowania przed szykanami." },
+    { "name": "Nürburgring GP", "country": "Niemcy", "km": "5,148", "note": "Techniczne sekcje, które karzą za zbyt wczesny gaz." },
+    { "name": "Barcelona", "country": "Hiszpania", "km": "4,657", "note": "Szybkie łuki i duże zużycie opon." }
+  ],
+  "classes": [
+    { "name": "Pro", "note": "Dla najszybszych. Pełna walka o zwycięstwo." },
+    { "name": "Gold", "note": "Doświadczeni kierowcy z równym tempem." },
+    { "name": "Silver", "note": "Znasz tory i uczysz się strategii." },
+    { "name": "Bronze", "note": "Pierwsze starty. Liczy się dojechanie do mety." }
+  ]
+}
