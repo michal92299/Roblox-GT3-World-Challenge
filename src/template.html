@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{tagline}}">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'><text y='9' font-size='9'>🏁</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Saira:ital,wdth,wght@0,50..125,400..900;1,50..125,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="#start">GT3 WC</a>
+  <nav><a href="#tory">Tory</a><a href="#klasy">Klasy</a><a href="#jak">Jak grać</a></nav>
+</header>
+<main>
+  <section id="start" class="hero">
+    <h1>{{title}}</h1>
+    <p>{{tagline}}</p>
+    <div class="actions">{{playButton}}{{discordButton}}</div>
+    <div class="gantry">
+      <div class="lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <button id="react" type="button">Sprawdź swój refleks</button>
+      <output id="result" aria-live="polite">Kliknij, gdy zgasną wszystkie światła.</output>
+    </div>
+  </section>
+  <div class="kerb"></div>
+  <section id="tory"><h2>Tory</h2><ul class="tracks">{{tracks}}</ul></section>
+  <section id="klasy"><h2>Klasy kierowców</h2><dl class="classes">{{classes}}</dl></section>
+  <section id="jak"><h2>Jak grać</h2>
+    <ol><li>Zaloguj się do Roblox i otwórz stronę gry.</li><li>Wybierz samochód i wyjedź na trening.</li><li>Przejedź kwalifikacje, aby zdobyć pole startowe.</li><li>Wystartuj w wyścigu i pilnuj limitów toru.</li></ol>
+  </section>
+</main>
+<footer>Fanowski projekt. Niepowiązany z Roblox Corporation ani SRO Motorsports Group. © {{year}}</footer>
+<script src="app.js"></script>
+</body>
+</html>
