@@ -12,32 +12,20 @@
 </head>
 <body>
 <header class="bar">
-  <a class="brand" href="#start">GT3 WC</a>
-  <nav><a href="#tory">Tory</a><a href="#klasy">Klasy</a><a href="#jak">Jak grać</a></nav>
+  <a class="brand" href="index.html">GT3 WC</a>
+  <nav><a href="tory.html">Tory</a><a href="index.html#jak">Jak grać</a></nav>
 </header>
 <main>
-  <section id="start" class="hero">
-    <div class="intro">
-      <h1>{{title}}</h1>
-      <p>{{tagline}}</p>
-      <div class="actions">{{playButton}}{{discordButton}}</div>
-    </div>
-    <div class="gantry">
-      <h2>Sprawdź swój refleks</h2>
-      <div class="lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-      <output id="result" aria-live="polite">Ruszaj, gdy zgasną wszystkie światła.</output>
-      <button id="react" type="button">Uruchom światła</button>
-      <p id="best">Rekord: brak</p>
-    </div>
+  <section class="hero">
+    <h1>{{title}}</h1>
+    <p>{{tagline}}</p>
+    <div class="actions">{{playButton}}{{discordButton}}<a class="btn" href="tory.html">Zobacz tory</a></div>
   </section>
   <div class="kerb"></div>
-  <section id="tory"><h2>Tory</h2><ul class="tracks">{{tracks}}</ul></section>
-  <section id="klasy"><h2>Klasy kierowców</h2><dl class="classes">{{classes}}</dl></section>
   <section id="jak"><h2>Jak grać</h2>
-    <ol class="steps"><li>Zaloguj się do Roblox i otwórz stronę gry.</li><li>Wybierz samochód i wyjedź na trening.</li><li>Przejedź kwalifikacje, aby zdobyć pole startowe.</li><li>Wystartuj w wyścigu i pilnuj limitów toru.</li></ol>
+    <ol class="steps"><li>Zaloguj się do Roblox i otwórz stronę gry.</li><li>Kliknij GRAJ w menu, żeby wjechać na tor.</li><li>Poczekaj na start sesji i odliczanie.</li><li>Jedź czysto i pilnuj swoich czasów.</li></ol>
   </section>
 </main>
 <footer>Fanowski projekt. Niepowiązany z Roblox Corporation ani SRO Motorsports Group. © {{year}}</footer>
-<script src="app.js"></script>
 </body>
 </html>
