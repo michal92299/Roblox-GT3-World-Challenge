@@ -16,7 +16,7 @@
 Folder `.github` jest ukryty. Przy przeciąganiu plików w przeglądarce łatwo go pominąć.
 
 ## Edycja
-Linki do gry i Discorda, tory i klasy zmienisz w `site.config.json`.
+Linki do gry i Discorda, i tory zmienisz w `site.config.json`.
 Tory, opisy i zasady są przykładowe, więc dopasuj je do swojej gry.
 
 ## Podgląd lokalny (Node.js)
