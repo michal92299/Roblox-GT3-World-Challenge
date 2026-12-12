@@ -1,18 +1,73 @@
 {
   "title": "Roblox GT3 World Challenge",
-  "tagline": "Wyścigi GT3 w Roblox. Wybierz tor, ustaw się na polach i czekaj, aż zgasną światła.",
-  "robloxUrl": "",
+  "tagline": "Wyścigi GT3 w Roblox. 13 torów, a co 30 minut wjeżdżasz na kolejny.",
+  "robloxUrl": "https://www.roblox.com/pl/games/111668583853186/Roblox-GT3-World-Challenge",
   "discordUrl": "",
   "tracks": [
-    { "name": "Spa-Francorchamps", "country": "Belgia", "km": "7,004", "note": "Długie proste, Eau Rouge i kapryśna pogoda." },
-    { "name": "Monza", "country": "Włochy", "km": "5,793", "note": "Najwyższe prędkości i ostre hamowania przed szykanami." },
-    { "name": "Nürburgring GP", "country": "Niemcy", "km": "5,148", "note": "Techniczne sekcje, które karzą za zbyt wczesny gaz." },
-    { "name": "Barcelona", "country": "Hiszpania", "km": "4,657", "note": "Szybkie łuki i duże zużycie opon." }
-  ],
-  "classes": [
-    { "name": "Pro", "note": "Dla najszybszych. Pełna walka o zwycięstwo." },
-    { "name": "Gold", "note": "Doświadczeni kierowcy z równym tempem." },
-    { "name": "Silver", "note": "Znasz tory i uczysz się strategii." },
-    { "name": "Bronze", "note": "Pierwsze starty. Liczy się dojechanie do mety." }
+    {
+      "name": "Monza",
+      "country": "Włochy",
+      "note": "Długie proste i mocne hamowania przed szykanami. Tu liczy się prędkość maksymalna i odwaga na dohamowaniu."
+    },
+    {
+      "name": "Imola",
+      "country": "Włochy",
+      "note": "Wąski tor w starym stylu. Wysokie tarki i szykany nie wybaczają błędów, a miejsca na wyprzedzanie jest mało."
+    },
+    {
+      "name": "Silverstone",
+      "country": "Wielka Brytania",
+      "note": "Szybki i płynny. Sekwencja Maggotts, Becketts i Chapel nagradza tych, którzy trzymają rytm."
+    },
+    {
+      "name": "Barcelona",
+      "country": "Hiszpania",
+      "note": "Długie łuki, które mocno obciążają przód auta. Dobre wyjście z ostatnich zakrętów daje szansę na prostej."
+    },
+    {
+      "name": "Hungaroring",
+      "country": "Węgry",
+      "note": "Zakręt za zakrętem i prawie bez chwili oddechu. Trudno tu wyprzedzić, więc warto dobrze wystartować."
+    },
+    {
+      "name": "Red Bull Ring",
+      "country": "Austria",
+      "note": "Krótkie okrążenie w górach. Podjazdy, mocne hamowania i szybkie zjazdy, więc różnice są bardzo małe."
+    },
+    {
+      "name": "Circuit of the Americas",
+      "country": "USA",
+      "note": "Strome podejście do pierwszego zakrętu, seria szybkich esów i długa prosta zakończona ostrym nawrotem."
+    },
+    {
+      "name": "Shanghai",
+      "country": "Chiny",
+      "note": "Pierwszy zakręt zacieśnia się jak ślimak. Na bardzo długiej prostej da się zaatakować przed nawrotem."
+    },
+    {
+      "name": "Nürburgring",
+      "country": "Niemcy",
+      "note": "Techniczny tor z ciasnym pierwszym nawrotem i szykaną pod koniec okrążenia. Za wczesny gaz szybko się mści."
+    },
+    {
+      "name": "Suzuka",
+      "country": "Japonia",
+      "note": "Układ w kształcie ósemki. Esy w pierwszym sektorze i szybki łuk 130R to prawdziwy test dla kierowcy."
+    },
+    {
+      "name": "Road America",
+      "country": "USA",
+      "note": "Długie proste wśród lasów Wisconsin, szeroki Carousel i szybki Kink, w którym błąd kończy się na bandzie."
+    },
+    {
+      "name": "Bahrain",
+      "country": "Bahrajn",
+      "note": "Tor na pustyni. Mocne hamowania i wolne wyjścia sprawiają, że najważniejsza jest trakcja."
+    },
+    {
+      "name": "Hockenheimring",
+      "country": "Niemcy",
+      "note": "Długi łuk prowadzący do nawrotu, a potem kręta sekcja stadionowa. Dobre miejsce na walkę koło w koło."
+    }
   ]
 }
