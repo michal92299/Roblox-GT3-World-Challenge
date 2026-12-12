@@ -1,0 +1,15 @@
+GT3UI linguist-detectable=true
+GT3UI linguist-documentation=false
+GT3UI linguist-language=LUAU
+
+SessionManager linguist-detectable=true
+SessionManager linguist-documentation=false
+SessionManager linguist-language=LUAU
+
+CarSpawnService linguist-detectable=true
+CarSpawnService linguist-documentation=false
+CarSpawnService linguist-language=LUAU
+
+TrackManager linguist-detectable=true
+TrackManager linguist-documentation=false
+TrackManager linguist-language=LUAU
